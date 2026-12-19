@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox</title>
+    <link rel="stylesheet" href="flexbox.css">
+    <style>
+    body {
+        font-family: Arial;
+        margin: 0;
+    }
+    
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #222;
+        padding: 15px 30px;
+        color: white;
+    }
+    
+    .links {
+        display: flex;
+        gap: 25px;
+    }
+    
+    a {
+        color: white;
+        text-decoration: none;
+    }
+    
+    a:hover {
+        color: orange;
+    }
+    
+    button {
+        padding: 10px 20px;
+        background: orange;
+        border: none;
+        cursor: pointer;
+    }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>Quad AI</h2>
+
+    <div class="links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <button>Login</button>
+</nav>
+
+</body>
+</html>
